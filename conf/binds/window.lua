@@ -26,9 +26,9 @@ hl.bind(mainMod .. " + mouse:273",          hl.dsp.window.resize(), { mouse = tr
 
 -- Move active window to workspace silently
 for i = 1, 9 do
-    hl.bind(mainMod .. " + SHIFT + " .. i, hl.dsp.window.move({ workspace = tostring(i), silent = true }))
+    hl.bind(mainMod .. " + SHIFT + " .. i, hl.dsp.window.move({ workspace = tostring(i), follow = false }))
 end
-hl.bind(mainMod .. " + SHIFT + 0", hl.dsp.window.move({ workspace = "10", silent = true }))
+hl.bind(mainMod .. " + SHIFT + 0", hl.dsp.window.move({ workspace = "10", follow = false }))
 
 -- Resize submap
 hl.bind(mainMod .. " + R", hl.dsp.submap("resize"))
