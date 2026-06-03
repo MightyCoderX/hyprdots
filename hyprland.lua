@@ -3,9 +3,12 @@
 -- Requires hyprland >= 0.55
 
 local scriptsDir = os.getenv("HOME") .. "/.dotfiles/scripts"
+local mainMod = "SUPER"
 
--- Make scriptsDir available globally so sub-modules can use it
+-- Make vars superglobals
 _G.scriptsDir = scriptsDir
+_G.mainMod = mainMod
+
 
 require("themes.mocha")
 
