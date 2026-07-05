@@ -49,3 +49,18 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"),       { repeating = 
 
 -- Touchpad toggle
 hl.bind("CTRL + SUPER + XF86TouchpadToggle", hl.dsp.exec_cmd(sd .. "/toggle_touchpad.sh"), { repeating = true })
+
+-- Woomer (like tsoding's boomer but for wayland)
+hl.bind(mainMod .. " + Z", function()
+	-- Safely query the active monitor object under the pointer
+	local active_monitor = hl.get_monitor_at_cursor()
+
+	-- Fallback default identifier if the cursor query drops out
+	local monitor_name = "eDP-1"
+
+	if active_monitor and active_monitor.name then
+		monitor_name = active_monitor.name
+	end
+
+	hl.dispatch(hl.dsp.exec_cmd(string.format("/home/mcx/.local/share/cargo/bin/woomer --monitor %s --zoom-min 0.05 --zoom-max 100", monitor_name)))
+end)
