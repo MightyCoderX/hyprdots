@@ -31,7 +31,8 @@ hl.config({
         kb_layout  = "it",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "caps:swapescape",
+        kb_options = "",
+        -- kb_options = "caps:swapescape",
         kb_rules   = "",
 
         numlock_by_default = true,
