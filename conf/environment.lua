@@ -21,8 +21,6 @@ hl.env("QT_AUTO_SCREEN_SCALE_FACTOR",      "1")
 hl.env("QT_QPA_PLATFORMTHEME",             "Adwaita-Dark")
 hl.env("QT_STYLE_OVERRIDE",                "Adwaita-Dark")
 
-hl.env("GTK_THEME", "Adwaita-dark")
-
 hl.env("MOZ_ENABLE_WAYLAND",    "1")
 hl.env("GDK_SCALE",             "1")
 hl.env("SDL_VIDEODRIVER",       "wayland")
