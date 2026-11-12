@@ -196,4 +196,8 @@ for i = 1,10 do
     end
 end
 
-hl.workspace_rule({ workspace = "special:scratchpad",  on_created_empty = terminal })
+hl.on("workspace.created", function(ws)
+    if ws.name == "special:scratchpad" and ws.is_empty then
+        hl.exec_cmd(terminal)
+    end
+end)
