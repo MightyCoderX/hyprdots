@@ -48,7 +48,7 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"),   { repeating = 
 hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"),       { repeating = true })
 
 -- Touchpad toggle
-hl.bind("CTRL + SUPER + XF86TouchpadToggle", hl.dsp.exec_cmd(sd .. "/toggle_touchpad.sh"), { repeating = true })
+hl.bind("CTRL + SUPER + XF86TouchpadToggle", hl.dsp.exec_cmd(sd .. "/toggle_touchpad.sh"), { repeating = false })
 
 -- Woomer (like tsoding's boomer but for wayland)
 hl.bind(mainMod .. " + Z", function()
