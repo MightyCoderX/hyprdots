@@ -46,6 +46,9 @@ hl.on("hyprland.start", function()
     -- Keyboard layout (XWayland)
     hl.exec_cmd("setxkbmap it")
 
+    -- Emacs server for fast emacs startup
+    hl.exec_cmd("emacs --daemon")
+
     -- Tray / apps
     hl.exec_cmd("kdeconnect-indicator")
     hl.exec_cmd("nextcloud")
