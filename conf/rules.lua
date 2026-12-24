@@ -115,6 +115,15 @@ hl.window_rule({
     size   = { 720, 480 },
 })
 
+-- Little Zen
+hl.window_rule({
+    name   = "little-zen-float",
+    match  = { class = "zen", title = "Little Zen" },
+    float  = true,
+    center = true,
+    size   = { 720, 480 },
+})
+
 -- Electron open file dialog
 hl.window_rule({
     name   = "electron-open-file-float",

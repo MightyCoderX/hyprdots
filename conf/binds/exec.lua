@@ -23,6 +23,7 @@ hl.bind(mainMod .. " + SHIFT + C",    hl.dsp.exec_cmd("hyprpicker -a && notify-s
 hl.bind(mainMod .. " + O",            hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | tesseract - - -l eng -l ita | wl-copy"))
 hl.bind(mainMod .. " + CTRL + W",     hl.dsp.exec_cmd(sd .. "/webcam.sh"))
 hl.bind(mainMod .. " + SHIFT + B",    hl.dsp.exec_cmd(sd .. "/bluetooth-toggle-connection.sh"))
+hl.bind(mainMod .. " + CTRL + T", hl.dsp.send_shortcut({ mods = "ALT", key = "L", window = "class:zen" }))
 
 -- Screenshots
 local screenshot     = sd .. "/screenshot.sh"
