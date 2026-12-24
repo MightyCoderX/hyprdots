@@ -124,6 +124,16 @@ hl.window_rule({
     size   = { 720, 480 },
 })
 
+-- Discord Stream Popout
+hl.window_rule({
+    name              = "discord-popout-float",
+    match             = { class = "discord", title = "Discord Popout" },
+    float             = true,
+    pin               = true,
+    size              = { 720, 408 },
+    keep_aspect_ratio = true,
+})
+
 -- Electron open file dialog
 hl.window_rule({
     name   = "electron-open-file-float",
