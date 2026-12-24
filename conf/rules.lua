@@ -115,7 +115,7 @@ hl.window_rule({
     size   = { 720, 480 },
 })
 
--- Little Zen
+-- Little Zen launcher
 hl.window_rule({
     name   = "little-zen-float",
     match  = { class = "zen", title = "Little Zen" },
